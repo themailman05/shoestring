@@ -359,3 +359,4 @@ ts,dseq,profile,provider_owner,gpu_model,mode,bid_price_uact_per_block,reachable
 2026-12-01T06:42:36.508041+00:00,,gpu,none,,,,False,,,exception:HTTPError:402 Client Error: Payment Required for url: https://console-api.akash.network/v1/deployments,
 2026-12-02T05:40:59.827430+00:00,,cpu-micro,none,,,,False,,,exception:HTTPError:402 Client Error: Payment Required for url: https://console-api.akash.network/v1/deployments,
 2026-12-03T06:58:42.517637+00:00,1796281122780,cpu-heavy,akash1dd2ehpql0u85raxuca4wmvj0fcfn82d0u7uzsw,,coverage,52.685568,True,41.9,4.088,,http://7p4jnbipgpcpf3gkm3ru4npjc8.ingress.poolab.org
+2026-12-04T06:49:21.562851+00:00,1796366961788,gpu,akash1uezxmc39c9uky9plqdvmnzp7yfwpyamjtq9g2w,pro6000se,coverage,4214.822207,True,34.0,3.561,,http://7rpms155f99qj25vscrdm2ru7s.ingress.pro6000.hou.aes.akash.pub
