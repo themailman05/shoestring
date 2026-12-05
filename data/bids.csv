@@ -2081,3 +2081,6 @@ ts,profile,provider,gpu_model,bid_price_uact_per_block,chosen
 2026-12-05T00:51:48.153262+00:00,cpu-heavy,akash1ggfvyhr9sar4uxjs4hth3p4kzrwk7lysnenj3g,,127.817747,False
 2026-12-05T00:51:48.153262+00:00,cpu-heavy,akash1cg7nnkwy8yzulr6x5egn7n06pgthz5wu5auvvv,,168.756644,False
 2026-12-05T00:51:48.153262+00:00,cpu-heavy,akash1qv3w9w2lt6xpxvtpuaf0hxwm2kn4xg9wmzpl7x,,426.0,True
+2026-12-05T10:32:51.039651+00:00,gpu,akash1hgulk6aekakqzc0v6wukrd3dy9n90f5gkl4ezk,t4,264.0,False
+2026-12-05T10:32:51.039651+00:00,gpu,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,a100,954.937254,False
+2026-12-05T10:32:51.039651+00:00,gpu,akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98,a100,3179.719429,True
