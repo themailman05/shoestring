@@ -2084,3 +2084,10 @@ ts,profile,provider,gpu_model,bid_price_uact_per_block,chosen
 2026-12-05T10:32:51.039651+00:00,gpu,akash1hgulk6aekakqzc0v6wukrd3dy9n90f5gkl4ezk,t4,264.0,False
 2026-12-05T10:32:51.039651+00:00,gpu,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,a100,954.937254,False
 2026-12-05T10:32:51.039651+00:00,gpu,akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98,a100,3179.719429,True
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash1s3hq36mpas4nmkqasn7fgwhs9968cgl3u5esnw,,1.922001,True
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash1dd2ehpql0u85raxuca4wmvj0fcfn82d0u7uzsw,,2.372595,False
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,,2.728624,False
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash15tl6v6gd0nte0syyxnv57zmmspgju4c3xfmdhk,,2.954114,False
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash19zzh7whjt4vfwxd5wtj3tjtyatnpntfhldshd8,,4.826603,False
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash1ggfvyhr9sar4uxjs4hth3p4kzrwk7lysnenj3g,,4.826603,False
+2026-12-05T20:20:10.827768+00:00,cpu-micro,akash1cg7nnkwy8yzulr6x5egn7n06pgthz5wu5auvvv,,5.466273,False
