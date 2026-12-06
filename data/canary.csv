@@ -364,3 +364,4 @@ ts,dseq,profile,provider_owner,gpu_model,mode,bid_price_uact_per_block,reachable
 2026-12-05T00:51:48.153262+00:00,1796431908391,cpu-heavy,akash1qv3w9w2lt6xpxvtpuaf0hxwm2kn4xg9wmzpl7x,,coverage,426.0,False,,,"exception:ReadTimeout:HTTPSConnectionPool(host='console-api.akash.network', port=443): Read timed out. (read timeout=30)",
 2026-12-05T10:32:51.039651+00:00,1796466771246,gpu,akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98,a100,coverage,3179.719429,True,48.6,4.675,,http://e8q4hjp835a9v7r4is79nhmsbo.ingress.a100.hou2.dd.akash.pub
 2026-12-05T20:20:10.827768+00:00,1796502011111,cpu-micro,akash1s3hq36mpas4nmkqasn7fgwhs9968cgl3u5esnw,,cheapest,1.922001,False,,,never_reachable,http://e7adddtqj5aslfe4gferr6qag0.ingress.froggy-servers.com
+2026-12-06T03:09:38.472937+00:00,1796526578649,cpu-heavy,akash1sevd2ymtty3dpq9ycxgkhuzzk4fe6mchqdwd4e,,cheapest,30.727433,True,59.2,17.557,,http://hb7j7cjuidc4tbhe7ia187q0jo.ingress.jjozzietech.com.au
