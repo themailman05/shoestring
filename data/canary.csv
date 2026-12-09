@@ -371,3 +371,4 @@ ts,dseq,profile,provider_owner,gpu_model,mode,bid_price_uact_per_block,reachable
 2026-12-07T15:03:15.726964+00:00,1796655796101,gpu,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,a100,coverage,954.937254,True,57.3,15.14,,http://ff2kro5ochdfn78plng7g7ulpg.ingress.zencloud.eu
 2026-12-08T04:57:05.493858+00:00,1796705825659,cpu-micro,akash1dd2ehpql0u85raxuca4wmvj0fcfn82d0u7uzsw,,cheapest,2.372595,True,34.9,8.188,,http://u1rvrk1rqteeb4jv3fmg95b0i4.ingress.poolab.org
 2026-12-08T18:06:59.651204+00:00,1796753219999,cpu-heavy,akash1cm6f79lw736kceh7t7mw4rf8nxr553jfnz2s3t,,coverage,395.0,False,,,"exception:ReadTimeout:HTTPSConnectionPool(host='console-api.akash.network', port=443): Read timed out. (read timeout=30)",
+2026-12-09T03:40:50.973787+00:00,1796787651254,gpu,akash1da2q04dvf9754j74l23v3758rlegu7tpr4l4zj,pro6000se,coverage,3747.281401,False,,,never_reachable,http://2av515ko8191pe6q4ptn0k9qj8.ingress.cloud.ednlab.link
