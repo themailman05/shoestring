@@ -2186,3 +2186,10 @@ ts,profile,provider,gpu_model,bid_price_uact_per_block,chosen
 2026-12-10T07:32:01.642486+00:00,cpu-heavy,akash1cg7nnkwy8yzulr6x5egn7n06pgthz5wu5auvvv,,168.756644,False
 2026-12-10T07:32:01.642486+00:00,cpu-heavy,akash1cm6f79lw736kceh7t7mw4rf8nxr553jfnz2s3t,,426.0,False
 2026-12-10T07:32:01.642486+00:00,cpu-heavy,akash1qv3w9w2lt6xpxvtpuaf0hxwm2kn4xg9wmzpl7x,,426.0,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash15tl6v6gd0nte0syyxnv57zmmspgju4c3xfmdhk,t4,191.877816,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash1hgulk6aekakqzc0v6wukrd3dy9n90f5gkl4ezk,t4,265.0,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,v100,330.991256,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98,a100,3179.719429,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash1da2q04dvf9754j74l23v3758rlegu7tpr4l4zj,pro6000se,3614.695203,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash1uezxmc39c9uky9plqdvmnzp7yfwpyamjtq9g2w,pro6000se,4214.822207,False
+2026-12-11T01:25:51.325976+00:00,gpu,akash17erkmem6xcugfnew2c0ujfqtet32j29ztk03jt,h100,5268.533573,True
