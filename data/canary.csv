@@ -376,3 +376,4 @@ ts,dseq,profile,provider_owner,gpu_model,mode,bid_price_uact_per_block,reachable
 2026-12-10T07:32:01.642486+00:00,1796887921820,cpu-heavy,akash1sevd2ymtty3dpq9ycxgkhuzzk4fe6mchqdwd4e,,cheapest,30.727433,True,51.6,17.943,,http://f4seu7rqg1dg3eq1raa8rruvu0.ingress.jjozzietech.com.au
 2026-12-11T01:25:51.325976+00:00,1796952351675,gpu,akash17erkmem6xcugfnew2c0ujfqtet32j29ztk03jt,h100,coverage,5268.533573,True,39.3,3.911,,http://orbmbunbq5da37r514s4pkaju0.ingress.h100.wdc.hh.akash.pub
 2026-12-11T17:59:38.486089+00:00,1797011978879,cpu-micro,akash1s3hq36mpas4nmkqasn7fgwhs9968cgl3u5esnw,,cheapest,2.349112,True,76.6,38.408,,http://ics9tud6ft8hl81qn4rps11ic0.ingress.froggy-servers.com
+2026-12-12T09:25:19.159500+00:00,1797067519381,cpu-heavy,akash1jk3v62a5kf7m4ee0lqpagwvvjyw6e3vnl5ggr9,,coverage,89.0,True,65.0,23.48,,http://p0nls2td3h9hbbdlumui456gc8.ingress.m5i.eu-sw-2.digitalfrontier.so
