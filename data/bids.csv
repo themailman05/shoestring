@@ -2222,3 +2222,5 @@ ts,profile,provider,gpu_model,bid_price_uact_per_block,chosen
 2026-12-13T01:57:23.893412+00:00,gpu,akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98,a100,3179.719429,False
 2026-12-13T01:57:23.893412+00:00,gpu,akash1da2q04dvf9754j74l23v3758rlegu7tpr4l4zj,pro6000se,3549.565141,False
 2026-12-13T01:57:23.893412+00:00,gpu,akash1uezxmc39c9uky9plqdvmnzp7yfwpyamjtq9g2w,pro6000se,4214.822207,True
+2026-12-13T15:53:13.935886+00:00,cpu-micro,akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm,,2.728624,False
+2026-12-13T15:53:13.935886+00:00,cpu-micro,akash15tl6v6gd0nte0syyxnv57zmmspgju4c3xfmdhk,,2.954114,True
